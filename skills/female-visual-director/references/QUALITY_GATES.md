@@ -55,3 +55,28 @@ Look for:
 
 ## Repair strategy
 Do not rewrite the entire prompt after every failure. Change the smallest set of variables that addresses the highest-impact defect. Preserve all already-correct properties.
+
+
+## Gate 8 — Human photographic credibility (mandatory)
+A technically attractive image can still fail if it reads as synthetic. Judge it as a plausible photograph someone could have posted, not as a beauty campaign.
+
+### Hard-fail signals
+- Face is uniformly smooth, symmetrical, or beauty-retouched beyond the reference.
+- Both eyes have matching glassy catchlights or iris detail that looks rendered.
+- Skin highlights are uniformly glossy across nose, cheeks, forehead, and shoulders.
+- Hair forms a perfect glossy curtain, repeated parallel strands, or decorative flyaways that do not obey gravity.
+- Pose is held for display rather than caused by an activity; hand-to-face gesture is repeated across frames.
+- Background is empty, pristine, or blurred into generic bokeh without a credible camera/environment relationship.
+- Every element is equally sharp, clean, and visually emphasized.
+
+### Positive evidence
+- Slightly uneven exposure and white balance consistent with mixed practical light.
+- Realistic phone-camera perspective, occasional edge distortion, imperfect crop, and non-central framing when appropriate.
+- Natural skin color variation and restrained retouching; do not artificially add pores or grain as a substitute.
+- Hair reacts to gravity, shoulders, clothing, humidity, and movement; flyaways occur irregularly.
+- Clothing creases at contact points and responds to body posture.
+- A clear everyday action creates the pose: reaching for a cup, turning toward a sound, checking a phone, walking, or adjusting a bag.
+- Background objects have believable scale, alignment, wear, and partial occlusion.
+
+### Acceptance rule
+A frame must pass identity, camera plausibility, materials, and human photographic credibility. Any hard-fail signal in face, skin, or hair blocks acceptance even if the image is attractive. Never use a numeric score generated inside the image as test evidence.
