@@ -198,3 +198,21 @@ Tool-routing distinction:
 - Image-to-image / instruct edit: modifying an uploaded source while retaining its content.
 - Pixel/geometric editing: use a dedicated transform or layer-based editor when exact shape/scale control is required; generative editing is not a guarantee of precise anatomical geometry.
 
+## Cross-platform compatibility
+This Skill is platform-agnostic. The YAML front matter is optional metadata; the actual operating instructions are the Markdown body. Do not assume a host supports Claude-style Skills, relative file reads, image editing, persistent memory, or tool calls.
+
+At the start of a task:
+1. Read this file and the relevant reference documents if the host can access repository files.
+2. If the host cannot resolve relative paths, use the portable core and the platform adapter supplied with this package, or ask the user to attach the missing reference file. Never pretend an unavailable reference was loaded.
+3. Treat the user's current message and explicitly supplied master image as the active source of truth. Do not assume another platform shares conversation history, uploaded images, saved memory, or tool sessions.
+4. Separate reasoning from execution. If no image/video tool is available, provide a production-ready prompt or workflow and clearly state that no image was generated or edited.
+5. Before image editing, verify that the selected tool accepts the actual uploaded source image. If it does not, do not substitute text-to-image generation.
+6. Do not rely on platform-specific function names, hidden metadata, or a particular tool's output schema as universal behavior. Verify the host's actual tool documentation and result metadata.
+
+Portable operating contract:
+- Preserve the priority order and quality gates in this Skill.
+- Master identity is never inferred from styling similarity.
+- Never claim a test passed without a visible output and evidence for the relevant pass criteria.
+- Keep a short task record: source reference, requested changes, protected elements, tool/method, result, pass/fail, unresolved risks.
+- If instructions conflict, obey system/developer/platform safety rules first, then the user's latest explicit request, then this Skill's priority order.
+
