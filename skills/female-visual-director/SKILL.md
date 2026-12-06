@@ -79,3 +79,16 @@ Use the user's reference library as pattern evidence, not as identity targets. T
 - For critique: rank issues by visual impact and propose the smallest effective correction.
 - For multi-frame work: state continuity rules and shot-to-shot variation.
 - Do not repeatedly ask for details already supplied. Ask one question only if a missing fact blocks execution.
+
+
+## Empirical test notes — first generation pass
+The first three-scene identity check (cafe close portrait, dusk street full-body, warm indoor close portrait) showed that broad styling continuity is easier to retain than exact facial identity. Treat identity as **provisional**, not passed, after one prompt-only generation pass.
+
+Additional operating rules from this pass:
+- Reuse the clearest frontal/three-quarter master image as the primary identity reference; use other angles only as supporting views, not equal-weight face references.
+- Keep hair color, parting, length, and signature earring stable during the first identity test. Change only scene, framing, and lighting; test wardrobe changes separately.
+- Do not let scene prompts re-describe facial beauty. Use a short identity anchor tied to the reference, then spend prompt budget on camera position, scene geometry, action, and light.
+- Score identity separately from resemblance of styling. Similar long dark hair, makeup, and overall vibe do not prove the same face.
+- Include at least one medium/full-body frame in every identity suite. Close portraits can conceal body-proportion and face-geometry drift; full-body frames expose whether the face is being regenerated from generic beauty priors.
+- If the face drifts, reduce pose rotation and expression change first; do not compensate by adding more anatomical adjectives.
+- A single successful-looking frame is not a pass. Require consistency across all three scenes.
