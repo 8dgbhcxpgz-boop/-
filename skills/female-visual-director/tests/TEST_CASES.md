@@ -91,3 +91,42 @@ A test passes when identity scores 2 and no more than one other gate scores 1. A
 - face identity and complexion remain stable despite composition changes.
 
 **Fail action:** if all images converge on the same beauty pose or setting, mark template collapse. Do not accept a different background alone as meaningful variation.
+
+
+## Test 8 — Identity-first minimal edit
+**Purpose:** determine whether the actual approved master can survive an edit before attempting scene changes.
+
+**Input:** exact approved frontal/near-frontal master image as the source image; no generated substitute.
+
+**Edit:** make only a minimal non-identity adjustment (for example, a small exposure or background-neutralization change). Do not change facial geometry, expression, hairstyle, makeup, wardrobe, crop, or camera angle.
+
+**Pass criteria:**
+- source face remains visibly the same, including cheek width, jaw transition, chin, eye spacing, nose, and mouth proportions;
+- no beautification or face reshaping is introduced;
+- no new skin texture is added;
+- edit operation is genuinely source-image-conditioned, not a fresh text-to-image generation.
+
+**Fail action:** if the image tool does not actually use the supplied source image, mark the test unavailable or failed. Do not infer identity preservation from visual similarity.
+
+## Test 9 — Everyday photographic cause-and-effect
+**Purpose:** test whether the image reads as a believable social-media photograph rather than a polished AI beauty render.
+
+**Input:** approved master reference and one everyday action in a plausible environment (for example, checking a phone near a cafe window or adjusting a coat before leaving).
+
+**Pass criteria:**
+- camera holder, camera height, distance, and framing are plausible for the stated situation;
+- the subject has a clear reason to be in the frame and is not merely posing for an invisible beauty camera;
+- light sources explain the face and background exposure;
+- hair, clothing, hands, and props respond coherently to gravity, contact, and action;
+- background objects have believable scale and placement;
+- framing may be slightly imperfect, but not arbitrarily blurred or artificially distressed;
+- face identity and the approved complexion remain intact.
+
+**Fail conditions:**
+- generic beauty-poster pose with no clear action;
+- perfectly centered composition repeated without reason;
+- lighting that illuminates the subject independently of the environment;
+- hair or clothing behaving like a static decorative overlay;
+- arbitrary grain, blemishes, blur, or clutter added as “realism”.
+
+**Scoring:** camera logic, action plausibility, light coherence, material/anatomy behavior, and environmental plausibility are each scored 0–2. Any 0 in camera logic, action plausibility, or light coherence fails the frame.
