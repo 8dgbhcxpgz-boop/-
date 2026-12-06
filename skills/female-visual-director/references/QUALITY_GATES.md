@@ -97,3 +97,29 @@ The target is not unedited documentary rawness. A believable finished social-med
 
 ### Revised pass/fail principle
 Do not fail an image merely because it looks retouched or aesthetically polished. Fail it when the retouching makes the image physically implausible, erases natural form, or creates the familiar synthetic/AI appearance. First fix the base photograph; polish only after it works.
+
+
+## Gate 9 — Face-shape lock (critical identity gate)
+The face silhouette is a protected identity feature. Do not let style, pose, makeup, lens language, or beauty enhancement redesign it.
+
+### Master silhouette to preserve
+- Overall outline: softly tapered oval, not round and not sharply V-shaped.
+- Upper/mid face: retain the reference's natural cheek width and cheek fullness; do not hollow or inflate the cheeks.
+- Lower face: narrow gradually toward the chin with a smooth jaw transition; do not widen the mandibular angle or make the jaw square.
+- Chin: short-to-moderate and softly rounded; do not lengthen, sharpen, or turn it into a needle point.
+- Preserve the relative forehead-to-midface-to-lower-face proportions. Do not shorten the midface or enlarge the eyes as a beautification shortcut.
+
+### Distortion diagnosis
+Before judging a face as drifted, check whether the difference is caused by camera distance, wide-angle selfie perspective, head rotation, or strong upward/downward camera angle. Prefer a moderate camera distance and near-eye-level camera for identity checks. Do not use an extreme close wide-angle selfie as the benchmark.
+
+### Hard-fail conditions
+- Face outline changes from tapered oval to round, square, or exaggerated V-shape.
+- Jaw width, chin length/point, or cheek volume visibly changes between test frames without a plausible pose/perspective explanation.
+- The model beautifies by enlarging eyes, shrinking the nose, narrowing the lower face, or inflating lips beyond the reference.
+
+### Repair order
+1. Return to the clearest front/three-quarter master image as the single primary identity anchor.
+2. Remove descriptive face-shape adjectives from the scene prompt except the short protected silhouette note; avoid competing facial descriptions.
+3. Keep expression neutral, head rotation modest, camera near eye level, and distance moderate.
+4. Generate a standalone frame and compare silhouette before makeup, skin finish, or styling.
+5. If silhouette fails, reject the frame. Do not attempt to fix identity drift with stronger beauty retouching.
