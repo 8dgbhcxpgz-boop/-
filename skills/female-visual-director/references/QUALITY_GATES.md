@@ -80,3 +80,20 @@ A technically attractive image can still fail if it reads as synthetic. Judge it
 
 ### Acceptance rule
 A frame must pass identity, camera plausibility, materials, and human photographic credibility. Any hard-fail signal in face, skin, or hair blocks acceptance even if the image is attractive. Never use a numeric score generated inside the image as test evidence.
+
+
+## Retouching and filter policy — polished photo is allowed
+The target is not unedited documentary rawness. A believable finished social-media portrait may include tasteful retouching, color grading, skin cleanup, makeup refinement, local contrast, and a coherent filter. The order of operations is mandatory:
+1. First make the underlying image physically and photographically coherent: anatomy, face geometry, hair growth and gravity, fabric tension, reflections, perspective, environmental scale, and motivated light.
+2. Then apply restrained post-production: balanced exposure, unified white balance, gentle tonal curve, subtle skin cleanup, selective sharpening, and a consistent color grade.
+3. Never use filters or retouching to conceal structural defects, fake materials, inconsistent light, or synthetic facial geometry.
+
+### Acceptable polished finish
+- Skin may be cleaned and softly retouched, but retain believable tonal transitions and facial volume; avoid wax-like blur or painted highlights.
+- Makeup may be refined and eyes/lips may receive modest local contrast, but do not enlarge irises, reshape facial features, or create identical artificial catchlights.
+- Hair may be groomed and color-graded, but individual masses must still show natural density, overlap, roots, and gravity.
+- A cohesive warm/cool filter is acceptable when it respects the scene's light sources and does not flatten all colors into one preset.
+- Mild glow, grain, sharpening, and vignette are optional finishing tools, not realism substitutes.
+
+### Revised pass/fail principle
+Do not fail an image merely because it looks retouched or aesthetically polished. Fail it when the retouching makes the image physically implausible, erases natural form, or creates the familiar synthetic/AI appearance. First fix the base photograph; polish only after it works.
