@@ -123,3 +123,28 @@ Before judging a face as drifted, check whether the difference is caused by came
 3. Keep expression neutral, head rotation modest, camera near eye level, and distance moderate.
 4. Generate a standalone frame and compare silhouette before makeup, skin finish, or styling.
 5. If silhouette fails, reject the frame. Do not attempt to fix identity drift with stronger beauty retouching.
+
+
+## Anti-synthetic correction — reduce detail stacking
+Recent iterations became more synthetic when prompts over-specified pores, individual hair strands, flyaways, glossy highlights, and facial micro-detail. Reverse this approach.
+
+### Hair must be designed by mass and physics first
+- Define the overall hairstyle silhouette, parting, volume distribution, length, and how the hair rests on shoulders/clothing.
+- Use a few broad, irregular hair masses with natural overlap and weight; allow some sections to merge in shadow.
+- Add only sparse, incidental flyaways where motion, friction, or humidity would produce them.
+- Avoid evenly spaced strand lines, repeated thin filaments, uniform gloss, and hair that looks independently outlined from the background.
+- Do not demand visible individual strands everywhere. At normal viewing size, hair should read as believable hair volume, not a strand diagram.
+
+### Skin and face
+- Stop stacking pores, microtexture, wet highlights, and glossy skin descriptors.
+- Preserve natural facial volume and restrained tonal variation; avoid uniform blur and painted specular highlights.
+- Do not increase eye size, iris clarity, lip gloss, or nose highlight to manufacture attractiveness.
+
+### Prompt simplification
+- Keep the identity anchor short and reference-led.
+- Describe one camera relationship, one motivated light setup, one action, and one environmental interaction.
+- Remove redundant realism adjectives and excessive negative prompt lists.
+- Prefer a coherent ordinary photograph with a few imperfections over a hyper-detailed beauty render.
+
+### Acceptance check
+View the image at normal phone-screen size and as a thumbnail. If the first impression is a rendered beauty portrait, reject it even if zoomed-in texture looks detailed. Realism is judged by the coherence of the whole photograph, not the amount of detail.
