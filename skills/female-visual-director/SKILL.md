@@ -145,3 +145,33 @@ When complexion is being tuned, do not judge it from one flattering close-up.
 6. Record the result as a test outcome. A written standard or a successful single image is not proof that the Skill consistently passes.
 
 Run the skin and composition acceptance tests in `tests/TEST_CASES.md`. Identity remains a hard gate: if the source master cannot be used for actual image conditioning, do not claim that identity continuity has been validated.
+
+
+## Identity-first recovery and everyday-photo realism
+When the user asks to continue improving the character, prioritize verified identity and photographic plausibility over decorative beauty.
+
+### Identity-first recovery
+- Use one clearest frontal or near-frontal approved master as the primary source. Use side/profile images only as supporting views, never as equal-weight identity sources.
+- The first edit must be minimal: preserve face geometry, expression, hairstyle, and crop; change no scene or styling variable until the face has been checked.
+- For a controlled face-shape comparison, use near-frontal eye-level framing and moderate camera distance. Compare cheek width, jaw transition, chin length, eye spacing, nose projection, mouth width, and overall facial proportions.
+- A close wide-angle selfie, high camera, head tilt, or strong rotation can distort apparent face width. Do not label perspective distortion as identity drift without accounting for camera geometry.
+- If source-image editing is unavailable, stop. Do not substitute text-to-image generation and describe it as identity-preserving editing.
+
+### Everyday-photo realism
+Before writing a prompt, specify the photographic cause of the frame:
+- who is holding the camera (the subject, a friend, a fixed phone, or a photographer);
+- why the camera is at that distance and height;
+- what the subject is doing besides presenting their face;
+- what environmental details naturally enter the frame;
+- which light sources actually illuminate the face and background;
+- what small imperfections follow from the action (slight framing offset, fabric compression, hair contact, ordinary background clutter).
+
+Avoid manufacturing “imperfection” by adding random noise, blemishes, messy hair, or arbitrary blur. Realism comes from coherent cause-and-effect, not a checklist of defects.
+
+### Template-collapse response
+If two consecutive outputs repeat the same pose, crop, outfit family, gaze, and environment:
+1. Mark template collapse.
+2. Do not count the second image as a new successful test.
+3. Change the photographic situation, not merely the background description.
+4. Prefer a true source-image edit/variation that preserves identity while changing action, camera distance, outfit, and environment.
+5. If the tool cannot do this, report the limitation and do not keep producing near-duplicates.
