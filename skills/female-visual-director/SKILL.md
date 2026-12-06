@@ -92,3 +92,16 @@ Additional operating rules from this pass:
 - Include at least one medium/full-body frame in every identity suite. Close portraits can conceal body-proportion and face-geometry drift; full-body frames expose whether the face is being regenerated from generic beauty priors.
 - If the face drifts, reduce pose rotation and expression change first; do not compensate by adding more anatomical adjectives.
 - A single successful-looking frame is not a pass. Require consistency across all three scenes.
+
+
+## Master-reference feature map (from the user's current reference set)
+Use this as a compact visual checklist, not as a substitute for the actual image reference:
+- Face silhouette: softly tapered oval with a narrow lower face and a rounded, non-pointed chin; avoid exaggerating the V-line.
+- Eyes: elongated almond impression, softly defined upper lash line/eyeliner, natural brow shape; avoid enlarging the eyes or increasing iris size.
+- Nose and mouth: slim, restrained nose profile; softly defined nose tip; medium-full natural pink lips with a relaxed shape. Do not inflate lips or sharpen the nose bridge.
+- Hair: very dark brown, long, mostly straight with natural weight; near-center part with loose face-framing strands. Preserve uneven strand grouping and natural flyaways rather than a single glossy sheet.
+- Styling cues visible in the references: understated pearl/drop earrings, restrained warm-neutral makeup, soft pink lip tone. Treat these as secondary continuity cues, not identity proof.
+- Expression: calm, composed gaze; avoid forcing a permanently pouty expression or repeating the finger-to-lip gesture in every frame.
+
+## Identity test protocol — controlled variables
+For the next identity suite, use the clearest front/three-quarter reference as the primary image anchor and the side/profile image only as a supporting angle. Keep hairstyle, hair color, earrings, and makeup stable. Change one photographic variable per frame (distance, angle, or light), not all at once. Include one close portrait, one medium portrait, and one full-body frame. A suite passes only if facial structure remains recognizably stable in every frame; similar hair and makeup alone do not count.
