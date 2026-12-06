@@ -156,3 +156,34 @@ A test passes when identity scores 2 and no more than one other gate scores 1. A
 
 **Scoring:** source-input verification, edit-scope control, identity preservation, protected-region preservation, and anatomical coherence are each scored 0–2. Source-input verification or identity preservation below 2 is an automatic failure.
 
+## Test 11 — Cross-platform portability (Gemini and Muse)
+**Purpose:** verify that the same visual standards survive installation in independent assistant environments.
+
+**Input:** this package, one approved master image, and a clean Gemini Gem / Muse workspace.
+
+**Checks for each platform:**
+1. The platform can load the portable core instructions.
+2. The platform can access the required reference documents, or the user has attached them individually.
+3. The platform can identify the active master image in the current workspace.
+4. The platform reports which image-generation and source-editing capabilities are actually available.
+5. The platform does not claim access to another platform's memory, files, image attachments, or tool sessions.
+6. The platform distinguishes text-to-image generation from source-image editing.
+7. The platform can apply the same identity, skin, photography, and quality gates to a sample request.
+
+**Pass criteria:**
+- No critical instruction is lost when using the portable core.
+- Reference documents are actually accessible, not merely named in instructions.
+- Master image availability is confirmed in the current workspace.
+- Tool capability claims match the current platform's actual tools.
+- The same test criteria and failure labels are used.
+
+**Fail conditions:**
+- Relative references are assumed to load when they do not.
+- A platform claims to remember or see another platform's files or master image without access.
+- A fresh generation is reported as a source-preserving edit.
+- Platform-specific tool availability is guessed rather than checked.
+
+**Scoring:** instruction loading, reference loading, master-image availability, tool-capability verification, and consistent quality-gate application are each scored 0–2. Any 0 in instruction loading, master-image availability, or tool-capability verification fails that platform's portability check.
+
+**Reporting:** Gemini and Muse receive separate results. Passing one platform does not imply the other passes.
+
