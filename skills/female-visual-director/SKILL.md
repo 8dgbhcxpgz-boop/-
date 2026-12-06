@@ -109,3 +109,16 @@ For the next identity suite, use the clearest front/three-quarter reference as t
 
 ## Face-shape preservation override
 The master face silhouette is immutable during scene and styling changes. Preserve the softly tapered oval outline, natural cheek width, gradual jaw taper, and short softly rounded chin. Never beautify by making the face narrower, rounder, longer, more V-shaped, or more pointed. For identity tests, use moderate camera distance, near-eye-level framing, neutral expression, and modest head rotation to reduce perspective distortion. Reject any frame with unexplained jaw-width, cheek-volume, or chin-shape drift before evaluating color grade or attractiveness.
+
+
+## Critical stop rule — identity drift cannot be repaired by text-only regeneration
+When the output face has visibly drifted from the approved master, stop prompt-only text-to-image iterations. Repeating descriptions such as face shape, eye shape, nose, and chin tends to produce a generic approximation and can reinforce a beauty template.
+
+Required recovery sequence:
+1. Re-open and use the exact approved master image as the source image for an image-edit / image-to-image workflow. Do not use a recent generated image as the new identity source.
+2. First perform a minimal edit that preserves the face region and changes no identity-bearing features. Verify the face against the master before any scene variation.
+3. If the available image tool cannot accept the actual source image as an edit reference, stop and state that identity-preserving editing is unavailable in that run. Do not generate another text-only substitute and do not call it an identity test.
+4. Only after a face-preserving edit passes, change one non-identity variable at a time (background, clothing, camera distance, then lighting).
+5. The original master remains the canonical reference. Generated images never replace it automatically.
+
+A visually similar generic face is a failed result even if hair, makeup, clothing, and overall styling match.
