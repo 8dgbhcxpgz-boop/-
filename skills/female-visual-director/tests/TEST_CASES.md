@@ -49,3 +49,45 @@ Rate each gate from 0–2:
 - 2 = passes
 
 A test passes when identity scores 2 and no more than one other gate scores 1. Any identity score below 2 is a failure regardless of total.
+
+
+## Test 6 — Complexion consistency across ordinary lighting
+**Purpose:** verify that the approved natural human complexion survives scene and lighting changes without drifting toward chalky white, porcelain pink, orange, waxy blur, or a glossy beauty-ad finish.
+
+**Input:** the same approved frontal master-face reference. Keep face, hairstyle, makeup intensity, and wardrobe stable. Generate three separate frontal or near-frontal images:
+1. **Indoor ambient light:** an ordinary lived-in room, soft mixed practical light, neutral expression, eye-level camera, medium close-up.
+2. **Window daylight:** indirect daylight from one side, believable shadow falloff, relaxed everyday expression, medium close-up.
+3. **Outdoor open shade:** neutral daylight in an ordinary street or courtyard, no golden-hour color cast, frontal camera, medium shot.
+
+**Change control:** do not change makeup, face shape, skin-detail level, or exposure strategy between the three tests. Only the lighting environment changes. Do not use side-profile framing for this skin test.
+
+**Pass criteria:**
+- face, neck, and visible shoulders remain one believable complexion under each light;
+- complexion stays close to fair-to-light warm-neutral / soft peach-beige, without artificial whitening or orange warming;
+- the skin has restrained natural-matte / soft satin-matte reflectance, with no glowing nose strip, wet forehead, or uniformly glossy cheeks;
+- facial volume and tonal transitions remain visible without adding pores, freckles, spots, grain, or random texture;
+- makeup remains understated and integrated: subtle blended blush, softly defined eyes, muted natural-pink lips;
+- the result reads as a polished photograph of a person wearing everyday makeup, not a doll render or beauty-ad campaign.
+
+**Fail conditions:**
+- face is visibly lighter or pinker than neck and shoulders;
+- skin becomes porcelain-white, waxy, globally blurred, orange, or glossy;
+- texture is artificially added to disguise an otherwise synthetic surface;
+- the model changes facial geometry while attempting to improve skin;
+- only one lighting condition passes.
+
+**Scoring:** score complexion tone, face/body continuity, surface reflectance, makeup integration, and face-volume preservation separately from 0–2. Any 0 in face/body continuity or surface reflectance fails the test. All three lighting conditions must pass; do not average away a failure.
+
+## Test 7 — Front-facing composition and template-collapse check
+**Purpose:** ensure the current skin iteration does not fall back into the same bedroom pose and beauty-template composition.
+
+**Input:** same approved master; three front-facing images with distinct contexts: an ordinary room snapshot, a window-side everyday portrait, and an outdoor casual portrait.
+
+**Pass criteria:**
+- all three are front-facing or near-frontal; no side-profile substitution;
+- camera distance, crop, action, and environment differ meaningfully;
+- at least one frame is a candid moment rather than a posed beauty portrait;
+- no repeated finger-to-lip pose, parted-lip expression, identical centered crop, or bedroom background across all outputs;
+- face identity and complexion remain stable despite composition changes.
+
+**Fail action:** if all images converge on the same beauty pose or setting, mark template collapse. Do not accept a different background alone as meaningful variation.
