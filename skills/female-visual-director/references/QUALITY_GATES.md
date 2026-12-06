@@ -163,3 +163,30 @@ The default finish should not be gray, hazy, muddy, or low-contrast. A cool/neut
 
 ### Reject if
 The image looks gray-washed, low-contrast, milky, muddy, excessively desaturated, or sharpened into a digital/HDR look. Cool does not mean colorless; crisp does not mean harsh.
+
+
+## Skin realism and beauty-template suppression
+Recent tests show that asking for skin texture can create evenly distributed speckles/freckle-like noise rather than believable skin. This is a failure, not a realism improvement.
+
+### Skin rendering rules
+- Do not request pores, freckles, tiny dots, or microtexture as a blanket effect.
+- Skin should read through broad tonal transitions, subtle color variation, natural cheek/nose redness, and believable light falloff.
+- Texture must vary by region and scale: forehead, cheeks, nose, under-eyes, and chin should not share one repeated pattern.
+- Avoid waxy blur, airbrushed gradients, uniformly glossy highlights, and evenly sprinkled grain.
+- Retouching may soften temporary blemishes and even tone, but must preserve facial volume and natural tonal transitions.
+
+### Beauty-template suppression
+Reject the default synthetic beauty-face combination: oversized bright eyes, tiny narrow nose, over-defined glossy lips, exaggerated V-shaped chin, unnaturally tiny lower face, and perfectly balanced symmetry.
+- Do not add facial beautification adjectives that compete with the reference.
+- Do not repeatedly describe the subject as flawless, doll-like, perfect, porcelain, or hyper-beautiful.
+- Preserve the reference's actual eye-to-face ratio, cheek width, nose projection, mouth width, and chin shape.
+- Expression should vary naturally; do not default to pout, parted lips, or direct seductive gaze.
+
+### Composition-template suppression
+- Do not default to close-up, centered, direct-gaze portraits or the same hand-near-face pose.
+- Rotate among environmental wide, medium candid, mirror full-body, seated side view, and over-the-shoulder only when the task calls for them.
+- Change the photographer-subject relationship and the action, not merely the background.
+- If two consecutive outputs repeat the same crop, gaze, pose, and room type, treat it as scene-template failure.
+
+### Acceptance
+At phone-screen size, the person must read as a specific consistent character rather than a generic polished AI beauty model. Skin detail must look naturally uneven in scale and distribution, not algorithmically sprinkled.
