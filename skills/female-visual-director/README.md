@@ -9,6 +9,7 @@ A platform-agnostic visual direction and quality-control package for a recurring
 - `adapters/MUSE.md` — setup and usage guide for Muse.
 - `references/` — photography systems, quality gates, skin/makeup direction, and output templates.
 - `tests/TEST_CASES.md` — repeatable acceptance tests.
+- `tests/CROSS_PLATFORM_SMOKE_TEST.md` — the same setup/capability test to run independently in Gemini and Meta Muse.
 
 ## Compatibility model
 The Markdown instructions are the source of truth. Platform adapters explain how to load them; they do not change the visual standards. The YAML front matter in `SKILL.md` is optional and can be omitted when pasting instructions into a host that does not support Skill metadata.
@@ -23,13 +24,12 @@ No adapter can guarantee that a platform has the same tools, memory, uploaded fi
 5. Attach the approved master image in the Gem conversation whenever identity continuity matters. Do not assume the Gem has access to images from another chat or platform.
 6. Follow `adapters/GEMINI.md` for tool and limitation handling.
 
-## Muse setup
-1. Create or open the Muse workspace/agent where this character workflow will be used.
-2. Add `PORTABLE_CORE.md` as the primary instruction, or install `SKILL.md` if that Muse environment supports Markdown Skills with relative references.
-3. Add the files in `references/` as knowledge/reference documents. If Muse cannot load a folder, attach the files individually.
-4. Keep `TEST_CASES.md` available for evaluation; do not mix test criteria into every generation prompt unless running a test.
-5. Attach the approved master image in the active Muse workspace whenever identity continuity matters.
-6. Follow `adapters/MUSE.md` and verify the actual tools available in that Muse environment.
+## Meta Muse setup
+1. Open a Muse conversation or side chat for this character project.
+2. Upload `PORTABLE_CORE.md` and the required files in `references/` individually, plus `tests/TEST_CASES.md` and `tests/CROSS_PLATFORM_SMOKE_TEST.md` when evaluating.
+3. Upload the approved master image in that same conversation whenever identity continuity matters.
+4. Paste the setup instruction in `adapters/MUSE.md`. Meta documents that Muse skills are automatically available and do not need separate installation; this package should therefore be supplied as project files/instructions, not represented as a native Muse Skill installer.
+5. Follow `adapters/MUSE.md` and verify the actual tools available in that Muse account.
 
 ## Validation policy
 Specifications and test cases are not evidence of a passed generation. Identity preservation requires a verified source-image edit; prompt-only similarity does not pass the identity gate. Everyday-photo realism is evaluated through camera logic, action, light, materials, and environment—not by adding artificial defects.
