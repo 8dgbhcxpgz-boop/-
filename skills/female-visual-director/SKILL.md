@@ -175,3 +175,26 @@ If two consecutive outputs repeat the same pose, crop, outfit family, gaze, and 
 3. Change the photographic situation, not merely the background description.
 4. Prefer a true source-image edit/variation that preserves identity while changing action, camera distance, outfit, and environment.
 5. If the tool cannot do this, report the limitation and do not keep producing near-duplicates.
+
+## Source-image editing tool routing — required
+When an image is already attached and the user asks to change that image, route to a source-image editing capability, not a text-to-image generator.
+
+Before editing:
+1. Confirm the exact source image selected for this request. A prior generated output is not automatically the canonical master.
+2. Translate the request into a minimal edit scope. Separate identity-bearing regions (face geometry, hairline, hairstyle, body proportions) from protected regions (background, exposure, color grade, clothing, crop) according to the user's instruction.
+3. If the requested change is geometric or body-proportion related, verify that the selected editor supports that class of modification. Do not assume a retouch tool can reliably resize or reposition anatomy.
+4. If no source-image editing route is available, stop and explain the limitation. Do not silently fall back to text-to-image.
+
+During and after editing:
+- Use the original uploaded image as the actual edit input. Do not use a textual description or a generated lookalike as a substitute.
+- Keep the prompt narrowly scoped to the requested region and explicitly protect everything else.
+- Verify the tool result reports the source image as its input. A successful output alone does not prove source preservation.
+- Compare the output against the exact source for identity geometry and all protected regions.
+- If the face, body proportions, pose, framing, exposure, background, or clothing drift outside the requested scope, mark the edit failed.
+- Never call an output an identity-preserving edit unless the source-image input and preservation check both pass.
+
+Tool-routing distinction:
+- Text-to-image: new character or new scene where identity continuity is not required.
+- Image-to-image / instruct edit: modifying an uploaded source while retaining its content.
+- Pixel/geometric editing: use a dedicated transform or layer-based editor when exact shape/scale control is required; generative editing is not a guarantee of precise anatomical geometry.
+
