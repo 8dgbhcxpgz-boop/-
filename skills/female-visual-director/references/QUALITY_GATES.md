@@ -31,12 +31,14 @@ Judge the whole image at normal phone-screen size, not by zoomed-in texture.
 
 ## Gate 4 — Skin and face rendering
 - Do not blanket-request pores, freckles, speckles, grain, or microtexture.
-- Preferred complexion: an even, fair pink-white tone with the appearance of ordinary foundation and a light layer of setting powder. The finish should look like real makeup worn on real skin, not bare documentary skin and not a porcelain-doll render.
-- Target surface: soft natural-matte / satin-matte. Foundation evens the overall tone and gently conceals blemishes; powder reduces excess shine, especially around the T-zone, while leaving a little natural skin luminosity.
-- Keep believable skin volume and soft tonal transitions around cheeks, nose, under-eyes, and jaw. The complexion may be uniform, but it must not become a flat, featureless color field.
+- Preferred complexion: a believable natural human skin tone close to the current reference set — fair-to-light warm-neutral / soft peach-beige rather than chalky white or porcelain pink. Do not pursue whiteness as a beauty goal.
+- Face, neck, shoulders, and visible body skin must remain in one coherent complexion under the same light. The face must not be independently brightened or desaturated relative to the body.
+- Target surface: restrained natural-matte / soft satin-matte. A light everyday foundation may gently even the complexion, with modest powder control and subdued localized reflection. Avoid both dry flatness and glossy beauty-campaign shine.
+- Keep believable skin volume and soft tonal transitions around cheeks, nose, under-eyes, and jaw. Maintain the existing acceptable skin-detail level; do not add texture to compensate for a synthetic overall finish.
 - Avoid doll-like signals: waxy blur, airbrushed gradients, glassy or wet highlights, overly bright nose strips, perfectly identical smoothness across all facial areas, and hard artificial edge transitions.
 - Do not add visible pores, freckles, speckles, grain, or random texture as a substitute for realism. Do not deliberately introduce redness, mottling, or strong regional color shifts.
-- Retouching is allowed and desired: even the complexion, lightly conceal, set with powder, refine makeup, and apply restrained local contrast. Preserve the face's original geometry and facial volume.
+- Retouching is allowed but restrained: lightly even the complexion, refine makeup, and control local reflection without whitening the face or flattening facial volume. Preserve the face's original geometry and the natural relationship between face and body skin tone.
+- Makeup target from the latest user references: understated Korean daily makeup — softly defined eyes, subtle blush blended into the cheek rather than a visible pink patch, and a muted natural pink lip. Keep the makeup low-intensity and integrated with the complexion.
 - Do not enlarge irises, shrink the nose, inflate lips, sharpen the chin, or beautify away from the master.
 
 ## Gate 5 — Materials, anatomy, and action
@@ -45,8 +47,8 @@ Judge the whole image at normal phone-screen size, not by zoomed-in texture.
 - Use one clear action per frame; avoid repeating hand-to-face gestures or the same over-the-shoulder look.
 
 ## Gate 6 — Color, clarity, and finishing
-Default requested finish: cool-neutral, clean, clear, dimensional; not gray-washed or hazy.
-- Keep whites clean and dark hair deep but detailed. Skin should retain the user's preferred even pink-white complexion; avoid gray/cyan casts, muddy desaturation, and excessive orange warmth.
+Default requested finish: clean, clear, dimensional, with white balance motivated by the scene; not gray-washed or hazy.
+- Keep whites clean and dark hair deep but detailed. Skin should retain a believable warm-neutral / soft peach-beige human complexion consistent across face and body. Avoid chalky pink-white, artificial face brightening, gray/cyan casts, muddy desaturation, and excessive orange warmth.
 - Preserve clear but gentle highlight/midtone/shadow separation; do not lift every black into gray.
 - Use selective clarity and sharpening; reject crunchy microcontrast and artificial HDR.
 - Remove unintended haze, fog, milky bloom, muddy shadows, and excessive desaturation.
@@ -62,4 +64,4 @@ Default requested finish: cool-neutral, clean, clear, dimensional; not gray-wash
 A frame fails if Gate 1 fails. A frame also fails if any major physical/photo-coherence issue remains in Gates 2–5. Color grading and beauty retouching cannot rescue a structurally incorrect face or synthetic hair/skin. Never accept scores or labels rendered inside an image as evidence; review the actual image output.
 
 ## Retouching principle
-The target is a believable, polished social-media photograph with an even pink-white complexion and the finish of ordinary foundation plus lightly set powder. It should look like a real person wearing makeup: soft natural-matte/satin-matte skin, gently evened tone, restrained shine, and preserved facial volume. Not raw documentary skin, not visible-pore fetish, and not a porcelain doll.
+The target is a believable, polished social-media photograph with a natural human complexion close to the reference images: fair-to-light warm-neutral / soft peach-beige, not artificially white. The face must sit naturally with the neck and shoulders. Use restrained everyday foundation and light powder, soft natural-matte / satin-matte finish, subdued highlights, and preserved facial volume. Keep the current skin-detail level; do not add pores, freckles, speckles, or grain. Not raw documentary skin, not glossy beauty advertising, and not a porcelain doll.
