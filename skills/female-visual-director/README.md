@@ -10,6 +10,9 @@ A modular directing Skill for a recurring fictional adult female social-media ch
 - `references/OUTPUT_TEMPLATES.md`: prompt and sequence output formats
 - `tests/`: repeatable tests, review reports, and failure analysis
 
+## Validation policy
+Specifications and test cases are not evidence of a passed generation. Identity preservation requires a verified source-image edit; prompt-only similarity does not pass the identity gate. Everyday-photo realism is evaluated through camera logic, action, light, materials, and environment—not by adding artificial defects.
+
 ## Install
 Copy the entire `female-visual-director/` directory into the target agent's Skill directory. Keep the folder name and `SKILL.md` filename unchanged.
 
