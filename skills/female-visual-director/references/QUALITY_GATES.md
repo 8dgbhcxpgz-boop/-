@@ -148,3 +148,18 @@ Recent iterations became more synthetic when prompts over-specified pores, indiv
 
 ### Acceptance check
 View the image at normal phone-screen size and as a thumbnail. If the first impression is a rendered beauty portrait, reject it even if zoomed-in texture looks detailed. Realism is judged by the coherence of the whole photograph, not the amount of detail.
+
+
+## Color and clarity direction — cool, clean, dimensional
+The default finish should not be gray, hazy, muddy, or low-contrast. A cool/neutral clean grade is allowed and preferred when requested, while skin remains naturally colored.
+
+- White balance: neutral to slightly cool in ambient shadows; keep skin from turning cyan, gray, or lifeless.
+- Contrast: establish clear but gentle separation between highlights, midtones, and shadows. Preserve shadow detail without lifting every black into gray.
+- Clarity: retain crisp subject edges and believable material definition; avoid global over-sharpening, crunchy microcontrast, or artificial HDR.
+- Color: keep whites clean, dark hair deep but detailed, and skin warm-neutral. Avoid a uniform gray veil over the whole frame.
+- Light: use a motivated key light and controlled fill; do not flatten the face with equal illumination everywhere.
+- Atmosphere: remove unintended haze, bloom, fog, and washed-out blacks. Use glow only around actual bright sources and keep it restrained.
+- Finish: apply selective retouching and a coherent cool-neutral grade after the base image is physically coherent.
+
+### Reject if
+The image looks gray-washed, low-contrast, milky, muddy, excessively desaturated, or sharpened into a digital/HDR look. Cool does not mean colorless; crisp does not mean harsh.
