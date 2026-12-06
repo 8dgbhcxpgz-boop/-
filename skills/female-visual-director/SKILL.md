@@ -105,3 +105,7 @@ Use this as a compact visual checklist, not as a substitute for the actual image
 
 ## Identity test protocol — controlled variables
 For the next identity suite, use the clearest front/three-quarter reference as the primary image anchor and the side/profile image only as a supporting angle. Keep hairstyle, hair color, earrings, and makeup stable. Change one photographic variable per frame (distance, angle, or light), not all at once. Include one close portrait, one medium portrait, and one full-body frame. A suite passes only if facial structure remains recognizably stable in every frame; similar hair and makeup alone do not count.
+
+
+## Face-shape preservation override
+The master face silhouette is immutable during scene and styling changes. Preserve the softly tapered oval outline, natural cheek width, gradual jaw taper, and short softly rounded chin. Never beautify by making the face narrower, rounder, longer, more V-shaped, or more pointed. For identity tests, use moderate camera distance, near-eye-level framing, neutral expression, and modest head rotation to reduce perspective distortion. Reject any frame with unexplained jaw-width, cheek-volume, or chin-shape drift before evaluating color grade or attractiveness.
