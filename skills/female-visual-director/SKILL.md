@@ -133,3 +133,15 @@ The latest user-approved direction supersedes older wording that over-prioritize
 - Makeup reference: understated Korean daily makeup — softly defined eyes, restrained blush integrated into the cheeks, and a muted pink natural lip. Keep makeup readable but not dominant. Avoid strong blush blocks, exaggerated eyeliner, enlarged-looking eyes, and glassy lips.
 - When the user says the result is “too much”, reduce the overall retouching / stylization strength rather than adding more detail or changing facial features.
 - Do not keep regenerating near-identical centered portraits. If repeated outputs converge on the same synthetic finish, stop and change the method; disclose when true source-image editing is unavailable.
+
+
+## Skin validation protocol
+When complexion is being tuned, do not judge it from one flattering close-up.
+1. Keep the approved frontal master, makeup intensity, hairstyle, and skin-detail level fixed.
+2. Test the same frontal or near-frontal framing under ordinary indoor ambient light, indirect window daylight, and outdoor open shade.
+3. Compare face-to-neck/shoulder color continuity, overall complexion balance, surface reflectance, makeup integration, and preserved facial volume.
+4. Reject a result if it is artificially whitened, porcelain-pink, orange, waxy, glossy, or globally blurred. Do not add pores or random texture to compensate.
+5. Test composition separately: front-facing frames should vary in camera distance, action, and environment rather than repeating the same bedroom beauty pose.
+6. Record the result as a test outcome. A written standard or a successful single image is not proof that the Skill consistently passes.
+
+Run the skin and composition acceptance tests in `tests/TEST_CASES.md`. Identity remains a hard gate: if the source master cannot be used for actual image conditioning, do not claim that identity continuity has been validated.
