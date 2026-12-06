@@ -122,3 +122,14 @@ Required recovery sequence:
 5. The original master remains the canonical reference. Generated images never replace it automatically.
 
 A visually similar generic face is a failed result even if hair, makeup, clothing, and overall styling match.
+
+
+## Skin tone and makeup direction — current approved target
+The latest user-approved direction supersedes older wording that over-prioritized a pink-white complexion:
+- Target a believable natural human skin tone, close to the reference images' warm-neutral / soft peach-beige complexion. Fairness is acceptable, but do not push the face toward chalky white, porcelain pink, or a self-luminous pale finish.
+- Face, neck, shoulders, and visible body skin must belong to one coherent complexion under the same light. Do not brighten the face independently of the body.
+- Preserve the existing acceptable skin detail level. Do not add pores, freckles, speckles, blemishes, grain, or random texture as a realism shortcut.
+- The desired finish is a lightly made-up, camera-ready everyday complexion: gently evened foundation, restrained powder, natural tonal variation, and subdued localized reflection. It is neither bare-skin documentary realism nor glossy beauty-campaign skin.
+- Makeup reference: understated Korean daily makeup — softly defined eyes, restrained blush integrated into the cheeks, and a muted pink natural lip. Keep makeup readable but not dominant. Avoid strong blush blocks, exaggerated eyeliner, enlarged-looking eyes, and glassy lips.
+- When the user says the result is “too much”, reduce the overall retouching / stylization strength rather than adding more detail or changing facial features.
+- Do not keep regenerating near-identical centered portraits. If repeated outputs converge on the same synthetic finish, stop and change the method; disclose when true source-image editing is unavailable.
