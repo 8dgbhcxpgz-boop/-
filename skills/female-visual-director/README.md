@@ -22,5 +22,7 @@ The user's private master-face images are intentionally not stored in this repos
 ## Current status
 The skin and makeup direction has been revised to favor a believable warm-neutral / soft peach-beige human complexion, consistent face-to-body color, restrained everyday makeup, and no artificial texture additions. This is a specification update, not proof that image generation has passed. New acceptance tests cover complexion consistency across indoor ambient light, window daylight, and outdoor open shade, plus front-facing composition variation. Previous prompt-only generations showed identity drift, synthetic hair/skin, and repeated composition templates. These remain documented failures, not passed acceptance tests. The next valid identity test must use direct source-image conditioning; if unavailable, report that limitation rather than claiming identity lock.
 
+A source-image editing route is available in the current tool environment, but identity preservation and precise proportion edits have not yet been validated. The Skill now requires explicit source-input verification, narrow edit scope, and protected-region checks; unsupported geometric edits must be stopped rather than replaced with text-to-image regeneration. Test 10 defines this acceptance gate.
+
 ## Repository
 This folder currently resides in the user's existing Skill collection repository. It is designed to be portable as a standalone repository named `female-visual-director`. No repository migration has been performed yet.
