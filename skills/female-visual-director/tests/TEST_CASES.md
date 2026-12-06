@@ -130,3 +130,29 @@ A test passes when identity scores 2 and no more than one other gate scores 1. A
 - arbitrary grain, blemishes, blur, or clutter added as “realism”.
 
 **Scoring:** camera logic, action plausibility, light coherence, material/anatomy behavior, and environmental plausibility are each scored 0–2. Any 0 in camera logic, action plausibility, or light coherence fails the frame.
+
+## Test 10 — Source-image edit routing and scope preservation
+**Purpose:** prove that an uploaded source is genuinely used for editing and that only the requested region changes.
+
+**Input:** one exact approved source image and one narrowly scoped edit request. Example: adjust head-to-shoulder proportion while keeping the face identity, exposure, background, clothing, crop, and pose unchanged.
+
+**Preflight:**
+- Confirm that the selected tool accepts the actual uploaded source image.
+- Confirm that the tool supports the requested edit class. If precise geometric control is unavailable, mark the test unsupported rather than approximating with text-to-image.
+- Record the exact source image and requested change scope before execution.
+
+**Pass criteria:**
+- Tool metadata or result identifies the exact source image as the edit input.
+- Only the requested region or property changes.
+- Protected regions remain visually unchanged.
+- Face identity landmarks and body anatomy remain coherent.
+- The result is reviewed against the source at the same display scale.
+
+**Fail conditions:**
+- A new image is generated without conditioning on the uploaded source.
+- The face, hair, background, exposure, clothing, crop, or pose changes without permission.
+- A visually similar result is described as an identity-preserving edit without source-input evidence.
+- The tool does not support the requested geometric change.
+
+**Scoring:** source-input verification, edit-scope control, identity preservation, protected-region preservation, and anatomical coherence are each scored 0–2. Source-input verification or identity preservation below 2 is an automatic failure.
+
