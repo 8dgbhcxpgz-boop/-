@@ -31,9 +31,11 @@ Judge the whole image at normal phone-screen size, not by zoomed-in texture.
 
 ## Gate 4 — Skin and face rendering
 - Do not blanket-request pores, freckles, speckles, grain, or microtexture.
-- Skin realism comes primarily from believable facial volume, regional tonal transitions, restrained local color variation, and motivated light falloff.
-- Avoid waxy blur, airbrushed gradients, painted highlights, uniformly glossy skin, and evenly sprinkled dots.
-- Retouching is allowed: soften temporary blemishes, even tone, refine makeup, and apply selective local contrast without reshaping the face or erasing volume.
+- Preferred complexion: an even, fair pink-white tone is explicitly desirable. Do not force freckles, visible redness, mottling, strong regional color shifts, or a raw/unretouched look just to signal realism.
+- Separate complexion uniformity from surface rendering: the overall skin color may be smooth and consistent while facial volume, soft tonal gradients, subtle natural detail, and believable light falloff remain intact.
+- Avoid the porcelain-doll effect: wax-like uniform surface, erased facial planes, glassy specular shine, unnaturally sharp nose highlights, blurred feature boundaries, and identical smoothness across every facial area.
+- Skin realism comes from preserving facial form and plausible light response, not from adding conspicuous pores, freckles, speckles, grain, or random texture.
+- Retouching is allowed and desired: even the complexion toward a clean pink-white finish, soften temporary blemishes, refine makeup, and use restrained local contrast without reshaping the face or erasing facial volume.
 - Do not enlarge irises, shrink the nose, inflate lips, sharpen the chin, or beautify away from the master.
 
 ## Gate 5 — Materials, anatomy, and action
@@ -43,7 +45,7 @@ Judge the whole image at normal phone-screen size, not by zoomed-in texture.
 
 ## Gate 6 — Color, clarity, and finishing
 Default requested finish: cool-neutral, clean, clear, dimensional; not gray-washed or hazy.
-- Keep whites clean, dark hair deep but detailed, and skin warm-neutral rather than cyan or gray.
+- Keep whites clean and dark hair deep but detailed. Skin should retain the user's preferred even pink-white complexion; avoid gray/cyan casts, muddy desaturation, and excessive orange warmth.
 - Preserve clear but gentle highlight/midtone/shadow separation; do not lift every black into gray.
 - Use selective clarity and sharpening; reject crunchy microcontrast and artificial HDR.
 - Remove unintended haze, fog, milky bloom, muddy shadows, and excessive desaturation.
@@ -59,4 +61,4 @@ Default requested finish: cool-neutral, clean, clear, dimensional; not gray-wash
 A frame fails if Gate 1 fails. A frame also fails if any major physical/photo-coherence issue remains in Gates 2–5. Color grading and beauty retouching cannot rescue a structurally incorrect face or synthetic hair/skin. Never accept scores or labels rendered inside an image as evidence; review the actual image output.
 
 ## Retouching principle
-The target is a believable, polished social-media photograph—not unedited documentary rawness. Realistic base capture first; tasteful post-production second. Polished is acceptable. Physically implausible, template-like, or visibly synthetic is not.
+The target is a believable, polished social-media photograph with a clean, even pink-white complexion—not unedited documentary rawness and not a porcelain doll. Realistic facial volume and light response first; tasteful beauty retouching second. Smooth color is acceptable; waxy surface, glassy highlights, erased facial planes, and template-like features are not.
