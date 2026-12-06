@@ -1,28 +1,45 @@
 # Female Visual Director
 
-A modular directing Skill for a recurring fictional adult female social-media character.
+A platform-agnostic visual direction and quality-control package for a recurring fictional adult female character. It is designed to be usable in Gemini and Muse, as well as other assistants that accept Markdown instructions and reference files.
 
-## Contents
-- `SKILL.md`: core operating instructions and identity continuity rules
-- `references/VISUAL_SYSTEMS.md`: reusable photography and video grammars
-- `references/QUALITY_GATES.md`: prioritized visual QA and repair order
-- `references/SKIN_AND_MAKEUP_REFERENCE.md`: current approved complexion and makeup target
-- `references/OUTPUT_TEMPLATES.md`: prompt and sequence output formats
-- `tests/`: repeatable tests, review reports, and failure analysis
+## Package contents
+- `SKILL.md` — full operating instructions and identity-continuity rules.
+- `PORTABLE_CORE.md` — compact instruction set for hosts with limited Skill/file support.
+- `adapters/GEMINI.md` — setup and usage guide for a Gemini Gem.
+- `adapters/MUSE.md` — setup and usage guide for Muse.
+- `references/` — photography systems, quality gates, skin/makeup direction, and output templates.
+- `tests/TEST_CASES.md` — repeatable acceptance tests.
+
+## Compatibility model
+The Markdown instructions are the source of truth. Platform adapters explain how to load them; they do not change the visual standards. The YAML front matter in `SKILL.md` is optional and can be omitted when pasting instructions into a host that does not support Skill metadata.
+
+No adapter can guarantee that a platform has the same tools, memory, uploaded files, image-editing support, or context as another platform. The user must provide the approved master image in each independent workspace where identity continuity is required.
+
+## Gemini setup
+1. Create a Gem for this character/workflow.
+2. Paste the instruction content from `PORTABLE_CORE.md` into the Gem's instructions. If the instruction field permits a longer prompt, use the body of `SKILL.md` instead.
+3. Upload the relevant reference files from `references/` as Gem knowledge: at minimum `VISUAL_SYSTEMS.md`, `QUALITY_GATES.md`, `SKIN_AND_MAKEUP_REFERENCE.md`, and `OUTPUT_TEMPLATES.md`.
+4. Keep `TEST_CASES.md` available as a separate evaluation document.
+5. Attach the approved master image in the Gem conversation whenever identity continuity matters. Do not assume the Gem has access to images from another chat or platform.
+6. Follow `adapters/GEMINI.md` for tool and limitation handling.
+
+## Muse setup
+1. Create or open the Muse workspace/agent where this character workflow will be used.
+2. Add `PORTABLE_CORE.md` as the primary instruction, or install `SKILL.md` if that Muse environment supports Markdown Skills with relative references.
+3. Add the files in `references/` as knowledge/reference documents. If Muse cannot load a folder, attach the files individually.
+4. Keep `TEST_CASES.md` available for evaluation; do not mix test criteria into every generation prompt unless running a test.
+5. Attach the approved master image in the active Muse workspace whenever identity continuity matters.
+6. Follow `adapters/MUSE.md` and verify the actual tools available in that Muse environment.
 
 ## Validation policy
 Specifications and test cases are not evidence of a passed generation. Identity preservation requires a verified source-image edit; prompt-only similarity does not pass the identity gate. Everyday-photo realism is evaluated through camera logic, action, light, materials, and environment—not by adding artificial defects.
 
-## Install
-Copy the entire `female-visual-director/` directory into the target agent's Skill directory. Keep the folder name and `SKILL.md` filename unchanged.
+## Current project status
+- Visual direction, identity rules, quality gates, and reference standards are documented.
+- Prompt-only generations have shown identity drift, synthetic hair/skin, and repeated composition templates. These remain documented failures.
+- A source-image editing route has been identified in one ChatGPT tool environment, but service initialization failed during testing. This does not establish that Gemini or Muse can or cannot edit the source image.
+- Precise head/body proportion editing and cross-platform identity preservation remain unvalidated.
+- The standalone repository migration has not been completed; this package remains inside the existing Skill collection repository.
 
-## Master reference handling
-The user's private master-face images are intentionally not stored in this repository. Attach the approved original master image in the working session when identity continuity is required. Generated approximations must never replace the canonical master.
-
-## Current status
-The skin and makeup direction has been revised to favor a believable warm-neutral / soft peach-beige human complexion, consistent face-to-body color, restrained everyday makeup, and no artificial texture additions. This is a specification update, not proof that image generation has passed. New acceptance tests cover complexion consistency across indoor ambient light, window daylight, and outdoor open shade, plus front-facing composition variation. Previous prompt-only generations showed identity drift, synthetic hair/skin, and repeated composition templates. These remain documented failures, not passed acceptance tests. The next valid identity test must use direct source-image conditioning; if unavailable, report that limitation rather than claiming identity lock.
-
-A source-image editing route is available in the current tool environment, but identity preservation and precise proportion edits have not yet been validated. The Skill now requires explicit source-input verification, narrow edit scope, and protected-region checks; unsupported geometric edits must be stopped rather than replaced with text-to-image regeneration. Test 10 defines this acceptance gate.
-
-## Repository
-This folder currently resides in the user's existing Skill collection repository. It is designed to be portable as a standalone repository named `female-visual-director`. No repository migration has been performed yet.
+## Important limitation
+This repository is a set of instructions, reference material, and tests—not a model, image-generation engine, or cross-platform plugin. Actual output quality depends on each host's models, image inputs, tools, context limits, and configuration.
